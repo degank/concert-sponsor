@@ -3,7 +3,7 @@ let app = new express();
 
 // set up database connection
 const knex = require("knex")({
- client: "mysql",
+ client: "mysql2",
  connection: {
   host:"concert-db-instance-1.c61dq6ysma4i.us-east-2.rds.amazonaws.com",
   user: "admin",
